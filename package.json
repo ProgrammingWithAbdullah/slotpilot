@@ -12,9 +12,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "concurrently -k -n api,web -c blue,magenta \"npm run dev -w @slotpilot/api\" \"npm run dev -w @slotpilot/web\"",
-    "build": "npm run build -w @slotpilot/shared && npm run build -w @slotpilot/api && npm run build -w @slotpilot/web",
-    "start": "npm run start -w @slotpilot/api",
+    "dev": "node init && concurrently -k -n api,web -c blue,magenta \"npm run dev -w @slotpilot/api\" \"npm run dev -w @slotpilot/web\"",
+    "build": "node init && npm run build -w @slotpilot/shared && npm run build -w @slotpilot/api && npm run build -w @slotpilot/web",
+    "start": "node init && npm run start -w @slotpilot/api",
     "db:migrate": "npm run db:migrate -w @slotpilot/api",
     "db:seed": "npm run db:seed -w @slotpilot/api",
     "db:reset": "npm run db:reset -w @slotpilot/api",

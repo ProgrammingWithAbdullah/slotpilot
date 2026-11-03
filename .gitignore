@@ -2,8 +2,6 @@ node_modules/
 dist/
 coverage/
 *.tsbuildinfo
-.env
-.env.local
 .env.*.local
 !.env.example
 playwright-report/
@@ -12,3 +10,4 @@ test-results/
 *.log
 # Private interview / planning material
 planning/
+config.bat
