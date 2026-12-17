@@ -12,3 +12,8 @@ test-results/
 *.log
 # Private interview / planning material
 planning/
+
+# Keep secrets and local editor settings out of git
+.env.*
+!.env.example
+.vscode/
